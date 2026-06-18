@@ -1,0 +1,30 @@
+C:\Users\hp\source\repos\SMNFitnessTracking\bin\Debug\SMNFitnessTracking.exe.config
+C:\Users\hp\source\repos\SMNFitnessTracking\bin\Debug\SMNFitnessTracking.exe
+C:\Users\hp\source\repos\SMNFitnessTracking\bin\Debug\SMNFitnessTracking.pdb
+C:\Users\hp\source\repos\SMNFitnessTracking\obj\Debug\SMNFitnessTracking.csproj.AssemblyReference.cache
+C:\Users\hp\source\repos\SMNFitnessTracking\obj\Debug\SMNFitnessTracking.Login.resources
+C:\Users\hp\source\repos\SMNFitnessTracking\obj\Debug\SMNFitnessTracking.Properties.Resources.resources
+C:\Users\hp\source\repos\SMNFitnessTracking\obj\Debug\SMNFitnessTracking.Registration.resources
+C:\Users\hp\source\repos\SMNFitnessTracking\obj\Debug\SMNFitnessTracking.UpdateForm.resources
+C:\Users\hp\source\repos\SMNFitnessTracking\obj\Debug\SMNFitnessTracking.csproj.GenerateResource.cache
+C:\Users\hp\source\repos\SMNFitnessTracking\obj\Debug\SMNFitnessTracking.csproj.CoreCompileInputs.cache
+C:\Users\hp\source\repos\SMNFitnessTracking\obj\Debug\SMNFitnessTracking.exe
+C:\Users\hp\source\repos\SMNFitnessTracking\obj\Debug\SMNFitnessTracking.pdb
+C:\Users\hp\source\repos\SMNFitnessTracking\obj\Debug\SMNFitnessTracking.exe.config
+C:\Users\hp\source\repos\SMNFitnessTracking\obj\Debug\SMNFitnessTracking.Activity.resources
+C:\Users\hp\source\repos\SMNFitnessTracking\obj\Debug\SMNFitnessTracking.ActivitiesTable.resources
+C:\Users\hp\OneDrive\Desktop\DDOCP\214366_Su Myat Noe_Assignment\214366_Su Myat Noe_Source Code\SMNFitnessTracking\bin\Debug\SMNFitnessTracking.exe.config
+C:\Users\hp\OneDrive\Desktop\DDOCP\214366_Su Myat Noe_Assignment\214366_Su Myat Noe_Source Code\SMNFitnessTracking\bin\Debug\SMNFitnessTracking.exe
+C:\Users\hp\OneDrive\Desktop\DDOCP\214366_Su Myat Noe_Assignment\214366_Su Myat Noe_Source Code\SMNFitnessTracking\bin\Debug\SMNFitnessTracking.pdb
+C:\Users\hp\OneDrive\Desktop\DDOCP\214366_Su Myat Noe_Assignment\214366_Su Myat Noe_Source Code\SMNFitnessTracking\obj\Debug\SMNFitnessTracking.csproj.AssemblyReference.cache
+C:\Users\hp\OneDrive\Desktop\DDOCP\214366_Su Myat Noe_Assignment\214366_Su Myat Noe_Source Code\SMNFitnessTracking\obj\Debug\SMNFitnessTracking.exe.config
+C:\Users\hp\OneDrive\Desktop\DDOCP\214366_Su Myat Noe_Assignment\214366_Su Myat Noe_Source Code\SMNFitnessTracking\obj\Debug\SMNFitnessTracking.ActivitiesTable.resources
+C:\Users\hp\OneDrive\Desktop\DDOCP\214366_Su Myat Noe_Assignment\214366_Su Myat Noe_Source Code\SMNFitnessTracking\obj\Debug\SMNFitnessTracking.Activity.resources
+C:\Users\hp\OneDrive\Desktop\DDOCP\214366_Su Myat Noe_Assignment\214366_Su Myat Noe_Source Code\SMNFitnessTracking\obj\Debug\SMNFitnessTracking.Login.resources
+C:\Users\hp\OneDrive\Desktop\DDOCP\214366_Su Myat Noe_Assignment\214366_Su Myat Noe_Source Code\SMNFitnessTracking\obj\Debug\SMNFitnessTracking.Properties.Resources.resources
+C:\Users\hp\OneDrive\Desktop\DDOCP\214366_Su Myat Noe_Assignment\214366_Su Myat Noe_Source Code\SMNFitnessTracking\obj\Debug\SMNFitnessTracking.Registration.resources
+C:\Users\hp\OneDrive\Desktop\DDOCP\214366_Su Myat Noe_Assignment\214366_Su Myat Noe_Source Code\SMNFitnessTracking\obj\Debug\SMNFitnessTracking.UpdateForm.resources
+C:\Users\hp\OneDrive\Desktop\DDOCP\214366_Su Myat Noe_Assignment\214366_Su Myat Noe_Source Code\SMNFitnessTracking\obj\Debug\SMNFitnessTracking.csproj.GenerateResource.cache
+C:\Users\hp\OneDrive\Desktop\DDOCP\214366_Su Myat Noe_Assignment\214366_Su Myat Noe_Source Code\SMNFitnessTracking\obj\Debug\SMNFitnessTracking.csproj.CoreCompileInputs.cache
+C:\Users\hp\OneDrive\Desktop\DDOCP\214366_Su Myat Noe_Assignment\214366_Su Myat Noe_Source Code\SMNFitnessTracking\obj\Debug\SMNFitnessTracking.exe
+C:\Users\hp\OneDrive\Desktop\DDOCP\214366_Su Myat Noe_Assignment\214366_Su Myat Noe_Source Code\SMNFitnessTracking\obj\Debug\SMNFitnessTracking.pdb
